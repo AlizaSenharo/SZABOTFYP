@@ -1,7 +1,7 @@
 # SZABOT 🤖
-**The Intelligent AI Assistant for SZABIST Hyderabad Campus**
+**The Intelligent AI Assistant for SZABIST**
 
-SZABOT is a specialized AI-powered web assistant designed to solve the problem of fragmented information at SZABIST Hyderabad. It uses a **Retrieval-Augmented Generation (RAG)** architecture to provide students and staff with real-time, accurate answers regarding class schedules, exam timetables, university events, and academic roadmaps.
+SZABOT is a specialized AI-powered web assistant designed to solve the problem of fragmented information at SZABIST. It uses a **Retrieval-Augmented Generation (RAG)** architecture to provide students and staff with real-time, accurate answers regarding class schedules, exam timetables, university events, and academic roadmaps.
 
 ---
 
